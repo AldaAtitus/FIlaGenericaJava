@@ -118,5 +118,6 @@ public class Main {
         System.out.println("Removendo elemento: " + filaVazia.proximo());
         System.out.println("Listando:");
         filaVazia.listar();
+
     }
 }
